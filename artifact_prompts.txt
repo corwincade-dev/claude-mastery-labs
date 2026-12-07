@@ -1,0 +1,14 @@
+Lab 2 - Prompts for building tools with Artifacts (no coding)
+
+Main prompt:
+Build me an interactive pricing calculator as an artifact. I run a cleaning business.
+Inputs: number of rooms, number of bathrooms, square footage, and a dropdown for
+"standard" or "deep" clean. Prices: $25 per room, $35 per bathroom, $0.08 per square
+foot, and deep clean costs 1.5x. Show the total in large text and a breakdown below it.
+Use a clean, friendly design.
+
+Follow-up edits (send one at a time):
+- Add a 10% discount checkbox for repeat customers.
+- Add a "Copy quote" button that copies the breakdown as text.
+- Make it look good on a phone.
+- Show the price for a weekly plan as well (15% off each visit).

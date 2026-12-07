@@ -1,0 +1,18 @@
+Lab 4 - Prompts to type inside Claude Code (one at a time)
+
+1. Explore:
+   What does this project do? Explain it like I'm new here.
+
+2. Build:
+   Create a simple expense tracker in tracker.py. It should let me add an expense
+   (date, category, amount) to expenses.csv and print the total for each category
+   for a given month. Follow the rules in CLAUDE.md. Add tests in tests/.
+
+3. Check:
+   Run the tests and fix anything that fails.
+
+4. Improve:
+   Add a command that shows my three biggest expenses this month.
+
+5. Save your work (requires git):
+   Commit my changes with a clear message.
