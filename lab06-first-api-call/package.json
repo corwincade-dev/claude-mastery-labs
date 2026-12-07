@@ -1,0 +1,8 @@
+{
+  "name": "lab06-first-api-call",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest"
+  }
+}
