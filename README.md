@@ -7,6 +7,17 @@ Every file here matches the code printed in the book, so you can copy and paste 
 
 Click the green **Code** button on this page, then **Download ZIP**. Unzip it anywhere on your computer.
 
+## 🔔 Get notified when the code is updated (free)
+
+Claude's tools change often. When a command or library changes, the files here are fixed and a new
+**release** is published. To get an email from GitHub each time that happens:
+
+1. Sign in to GitHub (a free account works).
+2. At the top of this page, click **Watch** → **Custom** → tick **Releases** → **Apply**.
+
+That's it. You'll only get an email when there's an update, never spam. You can turn it off the same way.
+While you're here, clicking **⭐ Star** helps other readers find this code.
+
 ## What's inside
 
 | Folder | Lab | For | What you'll do |
