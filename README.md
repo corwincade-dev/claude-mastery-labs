@@ -7,6 +7,15 @@ Every file here matches the code printed in the book, so you can copy and paste 
 
 Click the green **Code** button on this page, then **Download ZIP**. Unzip it anywhere on your computer.
 
+## 🎁 Free Full-Color Bonus Pack (optional)
+
+Readers can get a free 19-page color PDF: all the book's diagrams in color, 25 copy-and-paste power prompts,
+a one-page Claude cheat sheet, fill-in worksheets, and a 30-day Claude habit plan.
+
+**Get it here: https://forms.gle/thfpkSfmREMLDK2c7**. Enter your name and email, and the download link appears
+right after you submit. Your email is only used to send the bonus and is never sold or shared. The code in this
+repository stays completely free with no sign-up.
+
 ## 🔔 Get notified when the code is updated (free)
 
 Claude's tools change often. When a command or library changes, the files here are fixed and a new
